@@ -1,5 +1,5 @@
 # AMBIENT_AA
-A lightweight Arma 3 script, that will create immersive Anti-Aircraft fire, without endangering any aircraft <br>
+Immersive Anti-Aircraft fire that misses the plane on purpose, not endangering any aircraft, but creating a feeling of extreme danger <br>
 __Developed and tested in multiplayer__.
 
 The intention of this script is to create AA fire that feels very dangerous to the players, but is safe to fly through.<br>
@@ -18,8 +18,8 @@ https://youtu.be/VccGZs8KudA
 
 ## Modes:
 2 modes are available: 
-- __ambient__ (0): All AA fire misses the aircraft, engange up to 2.5 km<br>```[this, 0] spawn IRN_fnc_aaAmbient;```
-- __hybrid__ (1): Ambient fire up to 2.5km, direct+deadly fire for <900m<br>```[this, 1] spawn IRN_fnc_aaAmbient";```
+- __ambient__ (0): All AA fire misses the aircraft, engange up to 3km<br>```[this, 0] spawn IRN_fnc_aaAmbient;```
+- __hybrid__ (1): Ambient fire up to 3km, direct+deadly fire for <1000m<br>```[this, 1] spawn IRN_fnc_aaAmbient";```
 
 
 
@@ -31,16 +31,12 @@ https://youtu.be/VccGZs8KudA
 - with Littlebird set to "standard speed"
 
 ## Limitations:
-- Hovering, very large or very slow aircraft might be very, very unlucky and get hit. 
+- aircraft might be very, very unlucky and get hit, usually when flying right towards the AA gun.
 - Only aircraft are targetted, any non-aircraft units are ignored (on purpose)
 - AI will engage all enemy aircraft within a 2km radius. Engagement range might be lower for guns that can't operate that far (HMG on a tripod f.e.)
 
 ## TODO:
-- Autodetect size of aircraft and adjust dummy-target offset accordingly
-- every AA gun creates own dummy target
 - allow a "turn off" button to return to defautl behaviour
-- Allow detailed control over targetting behaviour
 
 ## Bugs:
-- multiple aircraft at once can confuse the AA guns
-- Praetorian CRAM manages to shoot down aircraft on accident sometimes
+- none know to date
